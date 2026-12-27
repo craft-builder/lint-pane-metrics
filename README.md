@@ -1,0 +1,1 @@
+Scans a captured tmux pane log given as a file argument, collapses consecutive duplicate ESLint rule hits, and prints Prometheus counter lines.
